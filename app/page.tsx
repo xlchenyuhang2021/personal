@@ -30,6 +30,9 @@ export default function Home() {
             <a href="#skills" className="nav-link">
               技能
             </a>
+            <Link href="/game" className="nav-link">
+              🎮 游戏
+            </Link>
             <Link href="/resume" className="nav-link nav-link-primary">
               查看简历
             </Link>
